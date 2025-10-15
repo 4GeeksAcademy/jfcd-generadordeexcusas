@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Excusas</title>
+</head>
+<body onload="document.getElementById('excuse').innerHTML = generateExcuse()">
+    <h1>I couldn't do my homework</h1>
+    <p id="excuse">My dog ate my homework</p>
+    <script>
+        function generateExcuse() {
+            let who = ['The dog', 'My grandma', 'The mailman', 'My bird'];
+            let action = ['ate', 'peed', 'crushed', 'broke'];
+            let what = ['my homework', 'the car', 'my phone'];
+            let when = ['before the class', 'when I was sleeping', 'while I was exercising', 'during my lunch', 'while I was praying'];
+
+            const pickRandom = (arr) => arr[Math.floor(Math.random() * arr.length)];
+
+            let randomWho = pickRandom(who);
+            let randomAction = pickRandom(action);
+            let randomWhat = pickRandom(what);
+            let randomWhen = pickRandom(when);
+
+            return `${randomWho} ${randomAction} ${randomWhat} ${randomWhen}.`;
+        }
+    </script>   
+</body>
+</html>
