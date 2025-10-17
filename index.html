@@ -15,9 +15,7 @@
             let action = ['ate', 'peed', 'crushed', 'broke'];
             let what = ['my homework', 'the car', 'my phone'];
             let when = ['before the class', 'when I was sleeping', 'while I was exercising', 'during my lunch', 'while I was praying'];
-
-            const pickRandom = (arr) => arr[Math.floor(Math.random() * arr.length)];
-
+            const pickRandom = (myArray) => myArray[Math.floor(Math.random() * myArray.length)];
             let randomWho = pickRandom(who);
             let randomAction = pickRandom(action);
             let randomWhat = pickRandom(what);
